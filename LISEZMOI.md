@@ -12,4 +12,15 @@ Dépôt officiel des applications `.puppy` signées de PuppyOS.
 - `puppyos/` : les paquets `.puppy` pour PuppyOS. Plus tard, ce dossier contiendra aussi `catalogue.txt` (la liste des paquets) et `catalogue.sig` (sa signature).
 - `android/` : les applications pour Android.
 
-Pour l'instant, aucun paquet n'est publié : chaque application arrivera ici après un test réussi et sa signature.
+Chaque application arrive ici après un test réussi et sa signature.
+
+## Paquets publiés
+| Application | Version | Fichier | SHA-256 | Droits |
+|---|---|---|---|---|
+| Pup Countdown | 1.0.0 | `puppyos/PupCountdown.puppy` | `623c3c413171926b2408e85050fc679933d8cb2594e2a5a942eec063d68504e0` | aucun réseau ; écrit seulement dans son dossier de données |
+
+**Pup Countdown** : comptes à rebours d'événements avec tirelire (jour J, avancement, économies, « J'y étais ! », forfait,
+argent perdu, palmarès). Sauvegarde automatique, export chiffré par mot de passe, import vérifié, compatible avec
+l'appli du téléphone. Fenêtré ou plein écran. Signé avec la clé des paquets PuppyOS (éditeur « PuppyOS »).
+
+Le catalogue signé (`catalogue.txt` + `catalogue.sig`) n'est pas encore publié : l'outil qui le fabrique n'existe pas encore.
